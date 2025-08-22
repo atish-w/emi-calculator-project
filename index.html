@@ -1,0 +1,42 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>emi-calculator</title>
+    <link rel="stylesheet" href="../public/style.css">                       
+    <script src="../public/script.js"> </script>
+</head>
+<body class="container-fluid">
+        <h1 align="center">Loan EMI-Calculate</h1>
+        <div class="row mt-4">
+            <div class="col">
+                <span>Amount you need</span> <input id="txtamount" type="text" >
+            </div> 
+            <div class="col">
+                <span>&nbsp;&nbsp;for</span> <input id="txtyear" type="text"> <span> Year</span>
+            </div>
+            <div class="col">
+   <span>&nbsp;  interest rate</span> <input id="txtrate" type="text"> <span>%</span>
+            </div>
+        </div> 
+        <div class="row mt-2">
+           <div class="col">
+            <span>&#8377; 50000</span> <input onchange="Amountchange()" value="50000" min="50000" max="100000" type="range" id="rangeamount"><span>&#8377; 10,0000 &nbsp;</span>
+           </div> 
+           <div class="col">
+            <span>&nbsp; 1 Year</span> <input onchange="Yearchange()" value="1" min="1" max="5" type="range" id="rangeyear"> <span> 5 Year &nbsp;</span>
+           </div>
+           <div class="col">
+            <span>&nbsp;&nbsp;&nbsp;8%</span> <input onchange="Ratechange()" value="8" min="8" max="16" step="0.1" type="range" id="rangerate"> <span>16%</span>
+           </div>
+        </div>
+        <div class="row mt-4">
+            <div class="col">
+                <button onclick="CalculateClick()" class="btn btn-primary">Calculate</button>
+            </div>
+        </div>
+        <div class="result">
+                <h1 id="result" align="center"></h1>    
+            </div>
+    </body>
+</html>
